@@ -3,7 +3,7 @@ Product Leadership Coach, Keynote speaker
 
 # Hello, GitHub! 👋
 
-I'm Simonetta Batteiger, a Product Leadership Coach.
+I'm Simonetta Batteiger, a Product Leadership Coach and keynote speaker about commercial skills and business acumen for product and tech people.
 
 ## About me
 - 🌎 I'm based in [Cologne, Germany]
